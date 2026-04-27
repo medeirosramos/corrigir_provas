@@ -1,0 +1,16 @@
+{
+  "turma": "1A",
+  "bimestre": "1",
+  "disciplinas": {
+    "Educação Tecnológica e Midiática":          [1, 2, 3, 4, 5],
+    "Fundamentos da Computação":                 [6, 7, 8, 9, 10],
+    "Arquitetura e Organização de Computadores": [11, 12, 13, 14, 15],
+    "Lógica de Programação":                     [16, 17, 18, 19, 20]
+  },
+  "gabarito": {
+    "1": "A", "2": "C", "3": "C", "4": "D", "5": "D",
+    "6": "C", "7": "D", "8": "B", "9": "A", "10": "C",
+    "11": "C", "12": "D", "13": "C", "14": "C", "15": "B",
+    "16": "A", "17": "C", "18": "C", "19": "B", "20": "A"
+  }
+}
